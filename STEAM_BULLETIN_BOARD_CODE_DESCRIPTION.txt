@@ -1,0 +1,210 @@
+[h1] Content: [/h1]
+[h2] Parts: [/h2]
+[list]
+	[*] [u][b]Water Cannon: [/b][/u]
+		∘ Replaced effect with quieter vacuum pump sound.
+		∘ Connect it to a water container with a trigger to water your plants more efficiently.
+		 
+	[*] [u][b]Fertilizer Cannon: [/b][/u]
+		∘ Connect it to a fertilizer container with a trigger to fertilize your plants more efficiently.
+		 
+	[*] [u][b]Seed Cannon: [/b][/u]
+		∘ Connect it to a seed container with a trigger to plant more efficiently.
+		 
+	[*] [u][b]Water Container: [/b][/u]
+		∘ Used to store larger amount of water and to fill water buckets, can reload water cannons.
+		 
+	[*] [u][b]Fertilizer Container: [/b][/u]
+		∘ Overwrite of abandoned 0.7.4 part - now fully scripted and vanilla aligned.
+		∘ Used to store larger amount of fertilizer and to reload fertilizer cannons.
+		 
+	[*] [u][b]Seed Container: [/b][/u]
+		∘ Overwrite of abandoned 0.7.4 part - now fully scripted and vanilla aligned.
+		∘ Used to store larger amount of seeds and to reload seed cannons.
+		 
+	[*] [u][b]Soil Bag: [/b][/u]
+		∘ Improved shading.
+[/list]
+
+[hr][/hr]
+[h2] Harvestables: [/h2]
+[list]
+	[*] [u][b]Burnt Trees: [/b][/u]
+		∘ Restored breaking with projectiles from 0.7.4, takes one - was 4.
+		 
+	[*] [u][b]Glue Clams: [/b][/u]
+		∘ Restored glue clam drops from 0.7.4.
+		 
+	[*] [u][b]Plantables: [/b][/u]
+		∘ Restored force grow from 0.7.4, active after
+		   finishing raid within 1 minute of mature time.
+[/list]
+
+[hr][/hr]
+[h2] New Schematics And Crafting: [/h2]
+[list]
+	[*] [u][b]Craftbot Recipes: [/b][/u]
+		∘ Fertilizer Cannon
+		∘ Seed Cannon
+		∘ Fertilizer Container
+		∘ Seed Container
+		∘ Glue
+		 
+	[*] [u][b]Default Hideout Unlock Schematic Trades: [/b][/u]
+		∘ Concrete Small Foundation
+		∘ Concrete Big Foundation
+		∘ Concrete Pillar
+		∘ Concrete Big Barrier
+		∘ Concrete Small Barrier
+		∘ Logic Gate
+		∘ Timer
+		∘ Piston
+		∘ Sensor
+		∘ Ladder
+		∘ Driver's Saddle Level 1
+		∘ Saddle Level 1
+		∘ Sport Suspension With Bearing Level 1
+		∘ Off-Road Suspension With Bearing Level 1
+		 
+	[*] [u][b]Deposit Unlock Schematics: [/b][/u]
+		∘ Tomato Crate
+			⠀⠀- Scrap Spudgun
+			⠀⠀- Fertilizer
+			⠀⠀- Respawn Bed
+		 
+		∘ Carrot Crate
+			⠀⠀- Glowstick
+			⠀⠀- Saw Blade
+			⠀⠀- Drill
+		 
+		∘ Redbeet Crate
+			⠀⠀- Water Cannon
+			⠀⠀- Seed Cannon
+			⠀⠀- Fertilizer Cannon
+[code]"activateQuest": "quest_build_watchtower", // Quest: "Home Is Where Your Couch Is"
+"prerequisiteQuest": "quest_clear_minidungeon" // Quest: "A farmers side husstle"[/code]
+		 
+		∘ Banana Crate
+			⠀⠀- Fancy Bed
+			⠀⠀- Gas Container
+			⠀⠀- Spudling Gun
+		 
+		∘ Blueberry Crate
+			⠀⠀- Water Container
+			⠀⠀- Seed Container
+			⠀⠀- Fertilizer Container
+[code]"activateQuest": "quest_find_recording", // Quest: "Lost And Found"
+"prerequisiteQuest": "quest_build_watchtower" // Quest: "Home Is Where Your Couch Is"[/code]
+		 
+		∘ Orange Crate
+			⠀⠀- Battery
+			⠀⠀- Battery Container
+			⠀⠀- Electric Engine Level 1
+[code]"activateQuest": "quest_find_excavation", // Quest: "Down below"
+"prerequisiteQuest": "quest_rebuild_watchtower" // Quest: "Built to last"[/code]
+		 
+		∘ Broccoli Crate
+			⠀⠀- Mountable Spud Gun
+			⠀⠀- Potato Ammo Container
+			⠀⠀- Growbed
+		 
+		∘ Pineapple Crate
+			⠀⠀- Hot Potato
+			⠀⠀- Fire Launcher
+			⠀⠀- Cornade
+		 
+	[*] [u][b]Deposit Unlock Trades: [/b][/u]
+		∘ Tomato Crate
+			⠀⠀- 20x Glow Stick
+			⠀⠀- 40x Fertilizer
+			⠀⠀- 60x Tomato Seeds
+		 
+		∘ Carrot Crate
+			⠀⠀- 5x Saw Blade
+			⠀⠀- 5x Drill
+			⠀⠀- 60x Carrot Seed
+		 
+		∘ Redbeet Crate
+			⠀⠀- Carpet Block Schematic
+			⠀⠀- 500x Scrap Wood Block
+			⠀⠀- 60x Redbeet Seeds
+		 
+		∘ Banana Crate
+			⠀⠀- Path Light Block Schematic
+			⠀⠀- 10x Soil Bag
+			⠀⠀- 60x Banana Seed
+			⠀⠀- 60x Chili Seed
+		 
+		∘ Blueberry Crate
+			⠀⠀- Armored Glass Block Schematic
+			⠀⠀- 100x Fire Extinguisher
+			⠀⠀- 60x Blueberry Seed
+		 
+		∘ Orange Crate
+			⠀⠀- Spaceship Floor Block Schematic
+			⠀⠀- 10x Sunshake
+			⠀⠀- 60x Orange Seed
+		 
+		∘ Broccoli Crate
+			⠀⠀- Spaceship Block Schematic
+			⠀⠀- 40x Circuit Board
+			⠀⠀- 60x Broccoli Seed
+		 
+		∘ Pineapple Crate
+			⠀⠀- 20x Schematic Box
+			⠀⠀- 20x Component Kit
+			⠀⠀- 60x Pineapple Seed
+		 
+	[*] [u][b]Quest Schematics: [/b][/u]
+		∘ Stranger In Need
+			⠀⠀- Toilet Schematic
+		 
+		∘ Build Watchtower
+			⠀⠀- Spudgun Schematic
+[/list]
+
+[hr][/hr]
+[h2] Units: [/h2]
+[list]
+	[*] [u][b]Red Totebot: [/b][/u]
+		∘ Flung perpendicular to plasma drill beam.
+		∘ Melee / projectiles uses vanilla hit-vector behaviour.
+[/list]
+
+[hr][/hr]
+[h2] Tiles: [/h2]
+[list]
+	[*] [u][b]Mechanic Station: [/b][/u]
+		∘ Restored Loot Crates From 0.7.4 At:
+			⠀⠀- Roof
+			⠀⠀- Sleeping Bunks
+			⠀⠀- Pipes
+		∘ Added Loot Crate:
+			⠀⠀- Gas Station
+		 
+	[*] [u][b]Hideout: [/b][/u]
+		∘ Added Loot Crates At:
+			⠀⠀- Broken Tank
+			⠀⠀- Main Building
+[/list]
+
+[hr][/hr]
+[h2] Workshop Mods Merged: [/h2]
+[list]
+	[*] [u][b]Status Panel (Hunger and Thirst - Survival mode): [/b][/u]
+		∘  Link: [url=https://steamcommunity.com/workshop/filedetails/?id=3773504776] Status Panel (Hunger and Thirst - Survival mode) [/url]
+		 
+	[*] [u][b]Totebot Head Drops As Item: [/b][/u]
+		∘ Link: [url=https://steamcommunity.com/workshop/filedetails/?id=3435256071] Totebot Head Drops As Item [/url]
+[/list]
+
+[hr][/hr]
+[h2] Info: [/h2]
+[list]
+	[*] Aka [i]Mono Mod[/i]
+	[*] Play as a normal custom game. Not compatible with other mods that
+	add or overwrite crafting recipes or core survival scripts.
+	[*] Fixed GUI padding in [b]Status Panel (Hunger and Thirst - Survival mode)[/b].
+	[*] Removed unneded [b]RefineryHook.lua[/b] from [b]Status Panel (Hunger and Thirst - Survival mode)[/b].
+[/list]
+[img]https://i.postimg.cc/vT1pqNSR/testimage.png[/img]
